@@ -1,1 +1,1 @@
-Welcome to the wpadcenter wiki!
+Welcome to WPAdCenter Wiki. Here we place our **developer focused documentation** for the **core WPAdCenter project**. See the links on the right side of the page to navigate!
