@@ -85,5 +85,5 @@ npm run build-watch
 ## Additional resources
 
 1. [Running unit tests](https://github.com/wpeka/wpadcenter/blob/trunk/tests/README.md)
-2. [Running e2e tests]
-3. [Extra VVV configurations]
+2. [Running e2e tests](https://github.com/wpeka/wpadcenter/wiki/)
+3. [Extra VVV configurations](https://github.com/wpeka/wpadcenter/wiki/)
